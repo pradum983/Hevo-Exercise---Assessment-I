@@ -87,23 +87,9 @@ Validation queries are provided in the snowflake folder to:
 
 ---
 
-## Screenshots
+## Submission Details
 
-### Hevo Pipeline
-![Hevo Pipeline Running](hevo-order-event-model.png)
-
-### Hevo Transformations
-![Customer Username Model](hevo-customer-model.png)
-![Order Events Model](hevo-order-event-model.png)
-
-### Snowflake Verification
-![Customers Username Result](snowflake-customer-result.png)
-![Order Events Result](snowflake-event-result.png)
-
-
-## Deliverables
-- Public GitHub repository
-- Hevo Pipeline ID
-- Hevo Account Team Name
-- Loom video walkthrough
+- Hevo Account Team Name: Praduiman Pokhriyal
+- Hevo Pipeline Name: postgres_to_snowflake_logical_replication
+- Hevo Pipeline ID: 3
 
